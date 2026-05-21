@@ -1,0 +1,95 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3 Copyright 2013 The Android Open Source Project
+4
+5 Licensed under the Apache License, Version 2.0 (the "License");
+6 you may not use this file except in compliance with the License.
+7 You may obtain a copy of the License at
+8
+9     http://www.apache.org/licenses/LICENSE-2.0
+10
+11 Unless required by applicable law or agreed to in writing, software
+12 distributed under the License is distributed on an "AS IS" BASIS,
+13 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+14 See the License for the specific language governing permissions and
+15 limitations under the License.
+16-->
+17<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+18    package="com.example.android.storageprovider"
+19    android:versionCode="1"
+20    android:versionName="1.0" >
+21
+22    <uses-sdk
+23        android:minSdkVersion="19"
+23-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml
+24        android:targetSdkVersion="29" />
+24-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml
+25
+26    <application
+26-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:25:5-64:19
+27        android:allowBackup="true"
+27-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:26:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.5.0] /home/dong/.gradle/caches/transforms-3/109c406f854d135ad1ed87dae876b357/transformed/core-1.5.0/AndroidManifest.xml:24:18-86
+29        android:debuggable="true"
+30        android:icon="@drawable/ic_launcher"
+30-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:27:9-45
+31        android:label="@string/app_name"
+31-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:28:9-41
+32        android:testOnly="true"
+33        android:theme="@style/MyAppTheme" >
+33-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:29:9-42
+34        <activity
+34-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:32:9-40:20
+35            android:name="com.example.android.storageprovider.MainActivity"
+35-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:33:13-41
+36            android:label="@string/app_name"
+36-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:34:13-45
+37            android:uiOptions="splitActionBarWhenNarrow" >
+37-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:35:13-57
+38            <intent-filter>
+38-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:36:13-39:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:37:17-69
+39-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:37:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:38:17-77
+41-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:38:27-74
+42            </intent-filter>
+43        </activity>
+44
+45        <!-- BEGIN_INCLUDE(provider_manifest) -->
+46        <!--
+47        Declare the document provider class MyCloudProvider to the system.  The MANAGE_DOCUMENTS
+48        permission belongs only to the Android system, ensuring this provider will never be used
+49        directly by another app.  The provider must grant URI permissions in order to expose the
+50        specific documents(s) chosen, while not sharing all of its data by default.  It must be
+51        exported to be visible outside the application, and it must include a filter with the intent
+52        "android.content.action.DOCUMENTS_PROVIDER" in order to be shown in the system document
+53        picker UI.
+54        -->
+55        <provider
+55-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:52:9-61:20
+56            android:name="com.example.android.storageprovider.MyCloudProvider"
+56-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:53:13-79
+57            android:authorities="com.example.android.storageprovider.documents"
+57-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:54:13-80
+58            android:exported="true"
+58-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:55:13-36
+59            android:grantUriPermissions="true"
+59-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:56:13-47
+60            android:permission="android.permission.MANAGE_DOCUMENTS" >
+60-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:57:13-69
+61            <intent-filter>
+61-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:58:13-60:29
+62                <action android:name="android.content.action.DOCUMENTS_PROVIDER" />
+62-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:59:17-84
+62-->/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/src/main/AndroidManifest.xml:59:25-81
+63            </intent-filter>
+64        </provider>
+65        <!-- END_INCLUDE(provider_manifest) -->
+66
+67    </application>
+68
+69</manifest>

@@ -1,0 +1,4 @@
+#Thu May 14 13:15:58 KST 2026
+base.0=/home/dong/SDA2/home/dhlee/2026SpringGitHub/new/storage-samples/StorageProvider/Application/build/intermediates/dex/debug/mergeDexDebug/classes.dex
+renamed.0=classes.dex
+path.0=classes.dex
